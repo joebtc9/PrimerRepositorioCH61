@@ -1,10 +1,10 @@
-# \#Primer Repositorio CH61
+# Primer Repositorio CH61
 
-\##Primer repositorio prueba
+## Primer repositorio prueba
 
 
 
-Este repositorio es para probar el \*\*flujo local\*\* y \*\*remoto\*\* 
+Este repositorio es para probar el **flujo local** y **remoto** 
 
 
 
